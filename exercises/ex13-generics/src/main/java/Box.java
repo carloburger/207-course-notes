@@ -51,6 +51,6 @@ public class Box<T> {
    */
   public static <T extends Comparable<T>> T max(T a, T b) {
     // TODO: use a.compareTo(b) to decide which to return.
-    return a.compareTo(b) > 0 ? a : b;
+    return a.compareTo(b) >= 0 ? a : b;
   }
 }
